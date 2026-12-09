@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поиск настольных игр</title>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <h1>Каталог настольных игр</h1>
+  <form id="filters">
+    <label for="query">Название</label>
+    <input id="query" name="query">
+    <label for="genre">Жанр</label>
+    <select id="genre" name="genre">
+      <option value="">Все</option><option value="strategy">Стратегия</option>
+      <option value="party">Для компании</option>
+    </select>
+    <label for="order">Сортировать</label>
+    <select id="order" name="order">
+      <option value="title">По названию</option><option value="duration">По длительности</option>
+    </select>
+    <button type="submit">Применить</button>
+    <button id="clear" type="button">Сбросить</button>
+  </form>
+  <p id="status" role="status"></p>
+  <ul id="games"></ul>
+</body>
+</html>
