@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Игротека — каталог настольных игр</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>Игротека</h1>
+    <p>Подберите настольную игру и соберите список избранного.</p>
+    <form id="filters">
+      <label>Название <input name="query" type="search" autocomplete="off"></label>
+      <label>Жанр <select name="genre"><option value="">Все</option><option value="strategy">Стратегия</option><option value="party">Для компании</option><option value="family">Семейная</option></select></label>
+      <label>Число игроков <input name="players" type="number" min="1" max="12" step="1"></label>
+      <label>Порядок <select name="order"><option value="title">Название</option><option value="duration">Длительность</option></select></label>
+      <label class="inline"><input name="onlyFavorites" type="checkbox"> Только избранные</label>
+      <div class="actions"><button type="submit">Применить</button><button type="reset">Сбросить</button></div>
+    </form>
+    <p id="results" role="status"></p>
+    <p id="storage-status" role="status"></p>
+    <ul id="catalog"></ul>
+  </main>
+</body>
+</html>
